@@ -13,10 +13,7 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
-  fallback-models:
-    - gpt-6-luna
-model: claude-haiku-5.5
-model-routing: false
+model: gpt-6-luna
 network:
   allowed:
     - github.blog
