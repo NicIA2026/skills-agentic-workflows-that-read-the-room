@@ -13,6 +13,8 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
+  fallback-models:
+    - claude-sonnet-5
 model: claude-haiku-5.5
 model-routing: false
 network:
