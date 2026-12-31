@@ -14,6 +14,7 @@ engine:
   id: copilot
   copilot-sdk: true
 model: gpt-6-luna
+model-routing: false
 network:
   allowed:
     - github.blog
