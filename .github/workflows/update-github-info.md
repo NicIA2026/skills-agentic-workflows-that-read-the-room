@@ -14,7 +14,7 @@ engine:
   id: copilot
   copilot-sdk: true
   fallback-models:
-    - claude-sonnet-5
+    - gpt-6-luna
 model: claude-haiku-5.5
 model-routing: false
 network:
